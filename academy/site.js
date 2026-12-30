@@ -14,7 +14,11 @@
 
   const creer = (nom, attributs, parent) => {
     const element = document.createElementNS('http://www.w3.org/2000/svg', nom);
-    for (const [cle, valeur] of Object.entries(attributs)) element.setAttribute(cle, valeur);
+    for (const [cle, valeur] of Object.entries(attributs)) {
+      // La protection de la page (index.html) refuse un attribut « style » écrit en texte.
+      if (cle === 'style') element.style.cssText = valeur;
+      else element.setAttribute(cle, valeur);
+    }
     parent?.append(element);
     return element;
   };

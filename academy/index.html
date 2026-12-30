@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- La page ne charge que ses propres fichiers : rien ne peut y être ajouté depuis un autre site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <title>Academy, le guide des avions et des chars</title>
   <meta name="description" content="Un guide gratuit pour Windows : une fiche pour chacun des 1 357 avions et 1 238 chars, des conseils rang par rang, des schémas animés et un glossaire. Tout se lit hors ligne.">
   <meta name="theme-color" content="#0b0e10">
@@ -22,7 +25,7 @@
   <link rel="preload" href="polices/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
-  <noscript><style>.films { display: none }</style></noscript>
+  <noscript><link rel="stylesheet" href="sans-script.css"></noscript>
 </head>
 <body>
 
