@@ -170,6 +170,8 @@ pre { overflow-x: auto; margin: 10px 0 16px; padding: 13px 16px; font: 500 14px/
 #questions { padding-block: clamp(64px, 8vw, 120px); }
 .questions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(28px, 4vw, 64px); margin-top: 36px; }
 .questions p { margin-top: 8px; }
+/* Demandé depuis le bas de page : on voit tout de suite où lire. */
+#erreur:target h3 { color: var(--ambre); }
 
 footer { padding-block: 24px 32px; font-size: 15px; color: var(--doux); background: var(--barre); border-top: 1px solid var(--filet); }
 footer .page { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 48px; }
