@@ -141,6 +141,8 @@ pre { overflow-x: auto; margin: 10px 0 16px; padding: 14px 18px; font: 15px/1.5 
 
 .questions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(28px, 4vw, 60px); margin-top: 40px; }
 .questions p { margin-top: 8px; }
+/* Demandé depuis le bas de page : on voit tout de suite où lire. */
+#erreur:target h3 { color: var(--vert); }
 
 footer { padding-block: 28px 40px; font-size: 15.5px; color: var(--doux); border-top: 1px solid var(--trait); }
 .liens { display: flex; flex-wrap: wrap; gap: 0 32px; margin-bottom: 12px; font-size: 16.5px; }
