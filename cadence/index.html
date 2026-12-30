@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- La page ne charge que ses propres fichiers : rien ne peut y être ajouté depuis un autre site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Cadence, le carnet de sport qui reste dans ton téléphone</title>
+  <meta name="description" content="Une app Android gratuite pour noter tes séances, tes charges, tes courses et ton poids. Sans compte, sans publicité : ce que tu notes ne quitte pas ton téléphone.">
+  <meta name="theme-color" content="#121614">
+  <link rel="canonical" href="https://foxi6.github.io/cadence/">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/icone.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://foxi6.github.io/cadence/">
+  <meta property="og:title" content="Cadence, le carnet de sport qui reste dans ton téléphone">
+  <meta property="og:description" content="Tes séances, tes charges, tes courses et ton poids au même endroit. Gratuit, sans compte et sans publicité, pour Android.">
+  <meta property="og:image" content="https://foxi6.github.io/cadence/images/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="page">
+    <a class="marque" href="#haut"><img src="images/logo.svg" width="32" height="32" alt="">cadence<span>.</span></a>
+    <nav aria-label="Sur cette page">
+      <a href="#seance">La séance</a>
+      <a href="#progres">Tes progrès</a>
+      <a href="#donnees">Tes données</a>
+      <a href="#installer">Installer</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="bouton petit" href="https://github.com/Foxi6/cadence-versions/releases/download/v4.3.1/Cadence-4.3.1.apk" data-telecharger>Télécharger</a>
+  </div>
+</header>
+
+<main id="haut">
+
+  <section class="entree">
+    <svg class="barres" viewBox="0 0 26 17" aria-hidden="true"><path d="M0 17 10 0h7L7 17zm12 0 7-12h7l-7 12z"/></svg>
+    <div class="page">
+      <div class="mots">
+        <h1>Le carnet de sport qui reste dans ton téléphone</h1>
+        <p class="chapeau">Tes séances, tes charges, tes courses et ton poids au même endroit. Gratuit, sans compte et sans publicité.</p>
+        <p class="actions">
+          <a class="bouton" href="https://github.com/Foxi6/cadence-versions/releases/download/v4.3.1/Cadence-4.3.1.apk" data-telecharger>Télécharger Cadence</a>
+          <a href="#installer">Comment l’installer</a>
+        </p>
+        <p class="faits">Version 4.3.1, 6 Mo, pour Android&nbsp;14 ou plus</p>
+        <div class="scanner">
+          <img src="images/qr.svg" width="116" height="116" alt="Code à scanner : il ouvre foxi6.github.io/cadence">
+          <p><b>Tu es sur un ordinateur&nbsp;?</b><br>Scanne ce code avec ton téléphone : il ouvre cette page.</p>
+        </div>
+      </div>
+      <div class="telephones">
+        <div class="telephone derriere"><img src="images/chrono.webp" srcset="images/chrono.webp 540w, images/chrono-2x.webp 1080w" sizes="290px" width="540" height="1200" alt="Le chronomètre de Cadence : 24 minutes de séance, et un repos dont il reste 1 minute 12."></div>
+        <div class="telephone"><img src="images/accueil.webp" srcset="images/accueil.webp 540w, images/accueil-2x.webp 1080w" sizes="310px" width="540" height="1200" fetchpriority="high" alt="L’accueil de Cadence : la séance du jour, Pectoraux, triceps et épaules, avec le bouton Valider la séance, puis la semaine en cours."></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page seance" id="seance">
+    <div class="titre">
+      <h2>Ta séance s’ouvre déjà&nbsp;remplie</h2>
+      <p>Tu corriges ce qui a changé, tu valides, c’est noté.</p>
+    </div>
+    <div class="telephone"><img src="images/seance.webp" srcset="images/seance.webp 540w, images/seance-2x.webp 1080w" sizes="380px" width="540" height="1200" loading="lazy" alt="Une séance dans Cadence : au développé couché, les charges de la dernière fois, une note de réglage et quatre séries déjà remplies."></div>
+    <ul>
+      <li><h3>La dernière fois sous les yeux</h3><p>Tes répétitions et tes charges, à reprendre d’un appui.</p></li>
+      <li><h3>Une machine est prise ?</h3><p>Remplace l’exercice par une variante. Ton programme, lui, ne change pas.</p></li>
+      <li><h3>Tes réglages, notés une fois</h3><p>Cran du siège, prise, appuis : la note revient à chaque séance.</p></li>
+      <li>
+        <h3>Ton repos, même écran verrouillé</h3>
+        <p>Tu le lances d’un appui, tu le règles depuis la notification.</p>
+        <img class="notification" src="images/notification.webp" srcset="images/notification.webp 498w, images/notification-2x.webp 996w" sizes="min(420px, 88vw)" width="498" height="193" loading="lazy" alt="La notification de Cadence pendant un repos : il reste 1 minute 10, avec les boutons Pause, plus 15 secondes et Arrêter.">
+      </li>
+    </ul>
+  </section>
+
+  <section class="bande" id="progres">
+    <div class="page">
+      <h2>Tu vois si ça avance</h2>
+      <div class="extraits">
+        <figure>
+          <div class="extrait"><img src="images/mois.webp" srcset="images/mois.webp 540w, images/mois-2x.webp 1080w" sizes="(max-width: 760px) 300px, 32vw" width="540" height="661" loading="lazy" alt="Le calendrier de décembre dans Cadence : chaque jour porte sa séance, avec une coche quand elle est faite."></div>
+          <figcaption><b>Ton mois d’un coup d’œil.</b> Ce qui est prévu, ce qui est fait.</figcaption>
+        </figure>
+        <figure>
+          <div class="extrait"><img src="images/courbes.webp" srcset="images/courbes.webp 540w, images/courbes-2x.webp 1080w" sizes="(max-width: 760px) 300px, 32vw" width="540" height="700" loading="lazy" alt="Les courbes d’un exercice dans Cadence : la charge maximale monte de 57,5 à 62,5 kg en un mois."></div>
+          <figcaption><b>Tes charges, séance après séance.</b> Et tes répétitions, ton volume, tes distances, ton allure.</figcaption>
+        </figure>
+        <figure>
+          <div class="extrait"><img src="images/poids.webp" srcset="images/poids.webp 540w, images/poids-2x.webp 1080w" sizes="(max-width: 760px) 300px, 32vw" width="540" height="600" loading="lazy" alt="La courbe du poids dans Cadence, avec sa tendance lissée : 77,9 kg."></div>
+          <figcaption><b>Ton poids, sans le yoyo.</b> La tendance lisse l’eau et les repas.</figcaption>
+        </figure>
+      </div>
+      <p class="note">Chaque mois, Cadence te prépare un bilan. Tes records, c’est toi qui les inscris : elle n’en invente jamais.</p>
+    </div>
+  </section>
+
+  <section class="page contenu">
+    <h2>Et tout le&nbsp;reste</h2>
+    <dl>
+      <div><dt>Exercices</dt><dd>111 mouvements expliqués, avec leurs variantes</dd></div>
+      <div><dt>Cardio</dt><dd>Course, marche, vélo, natation : tu prépares ta sortie, puis tu la notes</dd></div>
+      <div><dt>Repas</dt><dd>3&nbsp;006 aliments, 24 recettes et un planning de la semaine</dd></div>
+      <div><dt>Montre</dt><dd>Les données que ta montre envoie à Health Connect, comme le fait Samsung Health</dd></div>
+      <div><dt>Fichiers</dt><dd>Tes activités enregistrées ailleurs, en GPX, TCX, FIT ou CSV</dd></div>
+      <div><dt>Photos</dt><dd>Un coffre chiffré, fermé par ton code</dd></div>
+      <div><dt>Rappels</dt><dd>À tes heures, sans Internet</dd></div>
+    </dl>
+  </section>
+
+  <section class="donnees" id="donnees">
+    <div class="page">
+      <div>
+        <h2>Ce que tu notes ne quitte pas ton téléphone</h2>
+        <p class="chapeau">Cadence n’a ni serveur, ni compte, ni publicité, ni mesure d’audience.</p>
+        <p>L’envers : si tu perds ton téléphone, tu perds tes données. Fais une sauvegarde de temps en temps, dans les paramètres, et range-la ailleurs.</p>
+      </div>
+      <div>
+        <h3>Ce qui passe par Internet, et que tu peux refuser</h3>
+        <dl>
+          <div><dt>Les mises à jour</dt><dd>Cadence demande à GitHub s’il existe une nouvelle version, une fois par jour au plus.</dd></div>
+          <div><dt>La météo</dt><dd>Si tu l’actives, Open-Meteo reçoit ta ville ou ta position arrondie.</dd></div>
+          <div><dt>Strava</dt><dd>Si tu relies ton compte, Cadence y lit tes activités. Elle n’y écrit rien.</dd></div>
+        </dl>
+        <p>Pour Health Connect, tu choisis ce que Cadence peut lire. Là non plus, elle n’écrit rien.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="installer">
+    <h2>Installer Cadence</h2>
+    <ol class="etapes">
+      <li>
+        <h3>Télécharge le fichier</h3>
+        <p>Cadence-4.3.1.apk, 6 Mo. Il te faut un téléphone sous Android&nbsp;14 ou plus. Si ton navigateur demande confirmation, garde le fichier.</p>
+        <p><a class="bouton" href="https://github.com/Foxi6/cadence-versions/releases/download/v4.3.1/Cadence-4.3.1.apk" data-telecharger>Télécharger</a></p>
+        <p class="lance" role="status"></p>
+      </li>
+      <li>
+        <h3>Ouvre-le</h3>
+        <p>Android bloque d’abord ton navigateur, parce que Cadence ne vient pas du Play Store.</p>
+        <p>Appuie sur <b>Paramètres</b>, puis active <b>Autoriser depuis cette source</b>. Tu pourras retirer cette autorisation juste après.</p>
+      </li>
+      <li>
+        <h3>Appuie sur Installer</h3>
+        <p>Google Play Protect ne connaît pas encore Cadence et propose de l’analyser : accepte.</p>
+        <p>Ensuite, l’app t’annonce elle-même ses nouvelles versions. Rien ne s’installe sans ton accord.</p>
+      </li>
+    </ol>
+    <details>
+      <summary>Vérifier le fichier téléchargé</summary>
+      <p>Toutes les versions sont signées avec la même clé : Android refuse une mise à jour qui viendrait de quelqu’un d’autre. Pour contrôler aussi le fichier, compare son empreinte SHA-256. Sur un PC, cette commande PowerShell l’affiche :</p>
+      <pre><code>Get-FileHash .\Cadence-4.3.1.apk</code></pre>
+      <p>Il est intact si elle donne :</p>
+      <pre><code>22de605055e2ec3d36240c3edf7b8cb4073881974e9149a5fd21a1cd9df02397</code></pre>
+    </details>
+  </section>
+
+  <section class="bande" id="questions">
+    <div class="page">
+      <h2>Questions</h2>
+      <div class="questions">
+        <div>
+          <h3>Pourquoi Android me met en garde ?</h3>
+          <p>Il le fait pour toute app installée hors du Play Store. C’est une bonne protection : n’installe que ce que tu es venu chercher, depuis cette page.</p>
+        </div>
+        <div>
+          <h3>C’est vraiment gratuit ?</h3>
+          <p>Oui. Ni abonnement, ni achat, ni publicité.</p>
+        </div>
+        <div>
+          <h3>Et sur iPhone, ou sur PC ?</h3>
+          <p>Pas pour l’instant : Cadence est faite pour les téléphones Android.</p>
+        </div>
+        <div>
+          <h3>Et si je change de téléphone ?</h3>
+          <p>Enregistre une sauvegarde sur l’ancien, installe Cadence sur le nouveau, puis choisis cette sauvegarde. Tout est dans Paramètres, à la page « Sauvegarde locale ».</p>
+        </div>
+        <div>
+          <h3>Qui fait Cadence ?</h3>
+          <p>Foxi_6, en vibecoding : une IA écrit le code et les textes, à partir de ses idées et de ses choix. Ce site et les pages GitHub sont faits de la même façon.</p>
+        </div>
+        <div>
+          <h3>J’ai trouvé une erreur</h3>
+          <p>Raconte-la sur la <a href="https://github.com/Foxi6/cadence-versions/issues">page des signalements</a>. Il faut un compte GitHub, et tout le monde peut lire le message : n’y mets rien de personnel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="page">
+    <p class="liens">
+      <a href="https://github.com/Foxi6/cadence-versions/releases">Toutes les versions</a>
+      <a href="https://github.com/Foxi6/cadence-versions/issues">Signaler une erreur</a>
+      <a href="https://github.com/Foxi6">Foxi_6 sur GitHub</a>
+      <a href="https://foxi6.github.io/academy/">Academy, son autre app</a>
+    </p>
+    <p>Fait en vibecoding. Les images montrent des données d’exemple. Cadence est un carnet : elle ne remplace pas l’avis d’un médecin.</p>
+    <p><a href="https://repdb.co/">Exercise data by RepDB (repdb.co)</a>. Aliments : <a href="https://ciqual.anses.fr/">Anses, table Ciqual 2025</a>, Licence Ouverte 2.0. Météo : <a href="https://open-meteo.com/">Open-Meteo</a>, CC BY 4.0, et <a href="https://www.geonames.org/">GeoNames</a>.</p>
+    <p>Ni cookie, ni mesure d’audience sur ce site. Page hébergée par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  </div>
+</footer>
+
+</body>
+</html>
